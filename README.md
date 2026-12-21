@@ -1,5 +1,5 @@
 # PR_7
-# Multi-Utility Toolkit 🛠️
+# Multi-Utility Toolkit 
 
 ## Project Description
 
