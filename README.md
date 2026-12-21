@@ -22,7 +22,7 @@ The project is menu-driven and easy to use.
 - Python IDLE
 - Built-in Python Modules
 
-## 📂 Project Structure
+## Project Structure
 ```text
 Multi-Utility-Toolkit/
 │
@@ -36,7 +36,7 @@ Multi-Utility-Toolkit/
     |--- uuid_module.py
     |--- file_module.py
 ```
-## ⚙️ Project Modules and Features
+## Project Modules and Features
 ### 1. Datetime and Time Operations
 - Display current date and time.
 - Calculate difference between two dates.
@@ -83,11 +83,10 @@ Multi-Utility-Toolkit/
 1. Download or clone this repository.
 2. Open the project folder.
 3. Open Python IDLE.
-4. Open `main.py`.
-5. set all file like above stucture make one folder name toolkit and than add all file in this folder  __init__.py, datetime_module.py,math_module.py,random_module.py,uuid_module.py,file_module.py and than main.py is compulsory out of toolkit folder.
-6. open main.py 
-7. Press F5 to run the program.
-8. Select an option from the main menu.
+4. set all file like above stucture make one folder name toolkit and than add all file in this folder  __init__.py, datetime_module.py,math_module.py,random_module.py,uuid_module.py,file_module.py and than main.py is compulsory out of toolkit folder
+5. open main.py
+6. Press F5 to run the program.
+7. Select an option from the main menu.
 
 ## Python Concepts Used
 - Modules and Packages
